@@ -63,7 +63,7 @@ const BANDA = {
   ],
 
   // Video que aparece en la sección Música
-  video: "https://www.youtube.com/watch?v=HNth5he_1Ro",
+  video: "https://www.youtube.com/watch?v=8y5WwOFxoo0",
 
   // Conciertos en Discord. La hora va tal como la anuncian, en la zona horaria indicada;
   // la página la muestra convertida a la hora de quien la visita.
