@@ -25,9 +25,9 @@ const BANDA = {
   creditoFotos: "Ilustraciones de Jin, tomadas de la portada de Circo del Poeta.",
 
   historia: [
-    { cuando: "", texto: "PaNcho organiza en Discord una banda online tributo a Queen." },
-    { cuando: "", texto: "Llega Mr.Xjo y el proyecto se transforma en una banda de cuatro integrantes." },
-    { cuando: "", texto: "Por diferencias dentro del grupo, PaNcho y Mr.Xjo deciden seguir por su cuenta." },
+    { cuando: "2020", texto: "PaNcho organiza en Discord una banda online tributo a Queen." },
+    { cuando: "2021", texto: "Llega Mr.Xjo y el proyecto se transforma en una banda de cuatro integrantes." },
+    { cuando: "2021", texto: "Por diferencias dentro del grupo, PaNcho y Mr.Xjo deciden seguir por su cuenta." },
     { cuando: "2022", texto: "Nace Guí-Pia, una banda virtual entre Chile y México." },
     { cuando: "Hoy", texto: "Seguimos componiendo y grabando a distancia, y tocamos en vivo de servidor en servidor." }
   ],
@@ -89,6 +89,6 @@ const BANDA = {
 
   creditos: [
     { nombre: "Jin", link: "https://www.instagram.com/tzuv_art/", rol: "Portadas de Guí-Pia Vol. 1 y Vol. 2, Abandono Universal, Circo del Poeta y Atte. Guí-Pia, y un fanart" },
-    { nombre: "Alex", link: "https://www.instagram.com/n.drw8415/", rol: "Portada de Músicos Sin Pasado" }
+    { nombre: "Alex", link: "https://x.com/AlexDrawing8415", rol: "Portada de Músicos Sin Pasado" }
   ]
 };
