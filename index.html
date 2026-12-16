@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>Guí-Pia</title>
+  <meta name="description" content="Guí-Pia: guitarra desde Santiago, piano desde Ciudad Juárez. Una banda que nació en Discord.">
+  <!-- Vista previa al compartir el link (WhatsApp, Instagram, Discord, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Guí-Pia">
+  <meta property="og:description" content="Guitarra desde Santiago, piano desde Ciudad Juárez. Una banda que nació en Discord.">
+  <meta property="og:image" content="https://USUARIO.github.io/REPOSITORIO/img/compartir.jpg">
+  <link rel="icon" type="image/png" href="img/icono.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wdth,wght@50..125,100..900&display=swap">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <a class="marca" href="#inicio"><img src="img/logo-blanco.png" alt="Guí-Pia, inicio" width="1200" height="336"></a>
+    <nav aria-label="Secciones">
+      <a href="#musica">Música</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#conciertos">Conciertos</a>
+      <a href="#fanarts">Fanarts</a>
+      <a href="#creditos">Créditos</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="portada" id="inicio">
+      <div class="portada-texto">
+        <h1><img class="logo" src="img/logo-blanco.png" alt="Guí-Pia" width="1200" height="336"></h1>
+        <p class="frase" id="frase"></p>
+        <div class="redes" id="redes-portada"></div>
+      </div>
+      <figure class="portada-imagen" id="portada-imagen">
+        <img id="imagen-banda" alt="Ilustración de PaNcho y Mr.Xjo" width="900" height="900">
+        <figcaption id="credito-imagen"></figcaption>
+      </figure>
+    </section>
+
+    <div class="teclado" id="teclado" aria-hidden="true"></div>
+    <p class="pista" id="pista">Toca las teclas</p>
+
+    <section class="seccion" id="musica" aria-labelledby="t-musica">
+      <h2 id="t-musica">Música</h2>
+
+      <div class="destacado" id="destacado"></div>
+
+      <h3 class="subtitulo">Discografía</h3>
+      <ol class="discos" id="discos"></ol>
+
+      <div class="video" id="video"></div>
+      <p class="plataformas" id="plataformas"></p>
+    </section>
+
+    <section class="seccion" id="nosotros" aria-labelledby="t-nosotros">
+      <h2 id="t-nosotros">Nosotros</h2>
+      <ul class="integrantes" id="integrantes"></ul>
+      <p class="nota-credito" id="credito-fotos"></p>
+
+      <h3 class="subtitulo">Nuestra historia</h3>
+      <ol class="historia" id="historia"></ol>
+    </section>
+
+    <section class="seccion" id="conciertos" aria-labelledby="t-conciertos">
+      <h2 id="t-conciertos">Conciertos en Discord</h2>
+      <p class="intro">Tocamos en vivo en servidores de Discord.</p>
+      <ol class="conciertos" id="lista-conciertos"></ol>
+      <details class="pasados" id="conciertos-pasados">
+        <summary>Conciertos anteriores</summary>
+        <ol class="conciertos" id="lista-pasados"></ol>
+      </details>
+
+      <div class="invitacion">
+        <h3>¿Tienes un servidor de Discord?</h3>
+        <p>Invítanos a tocar. Llevamos nuestras canciones en vivo a tu comunidad, gratis.</p>
+        <div class="redes" id="contacto-tocar"></div>
+      </div>
+    </section>
+
+    <section class="seccion" id="fanarts" aria-labelledby="t-fanarts">
+      <h2 id="t-fanarts">Fanarts</h2>
+      <p class="intro" id="intro-fanarts"></p>
+      <ul class="galeria" id="galeria"></ul>
+    </section>
+
+    <section class="seccion" id="creditos" aria-labelledby="t-creditos">
+      <h2 id="t-creditos">Créditos</h2>
+      <p class="intro">Gracias a quienes dibujan y ayudan a Guí-Pia.</p>
+      <ul class="creditos" id="lista-creditos"></ul>
+    </section>
+  </main>
+
+  <footer class="pie" id="contacto">
+    <img class="pie-logo" src="img/logo-blanco.png" alt="Guí-Pia" width="1200" height="336" loading="lazy">
+    <p>Contacto: <a id="correo-pie"></a></p>
+    <div class="redes" id="redes-pie"></div>
+    <p class="creditos-pie">Hecho entre Santiago y Ciudad Juárez. © <span id="anio"></span> Guí-Pia</p>
+  </footer>
+
+  <dialog class="visor" id="visor" aria-label="Fanart">
+    <button class="visor-cerrar" id="visor-cerrar" aria-label="Cerrar">×</button>
+    <figure>
+      <img id="visor-img" alt="">
+      <figcaption id="visor-texto"></figcaption>
+    </figure>
+    <button class="visor-flecha anterior" id="visor-anterior" aria-label="Fanart anterior">‹</button>
+    <button class="visor-flecha siguiente" id="visor-siguiente" aria-label="Fanart siguiente">›</button>
+  </dialog>
+
+  <script src="contenido.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/piano.js"></script>
+</body>
+</html>
