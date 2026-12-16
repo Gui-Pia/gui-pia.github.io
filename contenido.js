@@ -42,7 +42,7 @@ const BANDA = {
     },
     {
       titulo: "Guí-Pia, Vol. 2", tipo: "Álbum", portada: "img/portadas/vol-2.jpg", portadaPor: "Jin",
-      links: { spotify: "https://open.spotify.com/intl-es/album/3Zdlod0Qz3KXQj5iA0eIyC?si=d3jnY_dMThSlTW1FNYbs5g", appleMusic: "https://music.apple.com/ar/album/gu%C3%AD-pia-vol-2/6837323983", amazonMusic: "https://music.amazon.com/albums/B0HSCSHDP2" }
+      links: { spotify: "https://open.spotify.com/intl-es/album/3Zdlod0Qz3KXQj5iA0eIyC?si=d3jnY_dMThSlTW1FNYbs5g", appleMusic: "https://music.apple.com/ar/album/gu%C3%AD-pia-vol-2/6837323983" }
     },
     {
       titulo: "Abandono Universal", tipo: "EP", portada: "img/portadas/abandono-universal.jpg", portadaPor: "Jin",
