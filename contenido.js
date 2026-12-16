@@ -38,23 +38,23 @@ const BANDA = {
   discografia: [
     {
       titulo: "Guí-Pia, Vol. 1", tipo: "EP", portada: "img/portadas/vol-1.jpg", portadaPor: "Jin",
-      links: { spotify: "", appleMusic: "https://music.apple.com/ar/album/gu%C3%AD-pia-i-ep/1693655012" }
+      links: { spotify: "https://open.spotify.com/intl-es/album/080OE0fPcHuG6vqZa2nkfh?si=cgQrhq5eQ8mWXlfLd3-2mQ", appleMusic: "https://music.apple.com/ar/album/gu%C3%AD-pia-ep/1869703626" }
     },
     {
       titulo: "Guí-Pia, Vol. 2", tipo: "Álbum", portada: "img/portadas/vol-2.jpg", portadaPor: "Jin",
-      links: { spotify: "", appleMusic: "https://music.apple.com/ar/album/gu%C3%AD-pia-vol-2/6837323983", amazonMusic: "https://music.amazon.com/albums/B0HSCSHDP2" }
+      links: { spotify: "https://open.spotify.com/intl-es/album/3Zdlod0Qz3KXQj5iA0eIyC?si=d3jnY_dMThSlTW1FNYbs5g", appleMusic: "https://music.apple.com/ar/album/gu%C3%AD-pia-vol-2/6837323983", amazonMusic: "https://music.amazon.com/albums/B0HSCSHDP2" }
     },
     {
       titulo: "Abandono Universal", tipo: "EP", portada: "img/portadas/abandono-universal.jpg", portadaPor: "Jin",
-      links: { spotify: "", appleMusic: "https://music.apple.com/ar/album/abandono-universal-ep/6828193305" }
+      links: { spotify: "https://open.spotify.com/intl-es/album/2m2kRMYE4MP0VWoBF9F4ex?si=nNHIAtynQXOwsjiGH7umJw", appleMusic: "https://music.apple.com/ar/album/abandono-universal-ep/6828193305" }
     },
     {
       titulo: "Circo del Poeta", tipo: "EP", portada: "img/portadas/circo-del-poeta.jpg", portadaPor: "Jin",
-      links: { spotify: "", appleMusic: "https://music.apple.com/ar/album/circo-del-poeta-ep/6830903685" }
+      links: { spotify: "https://open.spotify.com/intl-es/album/0PkWHroGtXXV5LReNxNu8V?si=nlyu2WBFSK6F-nAL_6BkoQ", appleMusic: "https://music.apple.com/ar/album/circo-del-poeta-ep/6830903685" }
     },
     {
       titulo: "Atte. Guí-Pia", tipo: "EP", portada: "img/portadas/atte-gui-pia.jpg", portadaPor: "Jin",
-      links: { spotify: "", appleMusic: "https://music.apple.com/ar/album/atte-gu%C3%AD-pia-ep/6841789757" }
+      links: { spotify: "https://open.spotify.com/intl-es/album/3OyPzBjMHa99DlXVuyk1gp?si=B_bO_BJUTquLCY9Twml1bQ", appleMusic: "https://music.apple.com/ar/album/atte-gu%C3%AD-pia-ep/6841789757" }
     },
     {
       titulo: "Músicos Sin Pasado", tipo: "", estreno: "2026-12-25", portada: "img/portadas/musicos-sin-pasado.jpg", portadaPor: "Alex",
