@@ -57,7 +57,7 @@ const BANDA = {
       links: { spotify: "https://open.spotify.com/intl-es/album/3OyPzBjMHa99DlXVuyk1gp?si=B_bO_BJUTquLCY9Twml1bQ", appleMusic: "https://music.apple.com/ar/album/atte-gu%C3%AD-pia-ep/6841789757" }
     },
     {
-      titulo: "Músicos Sin Pasado", tipo: "EP", estreno: "2026-12-25", portada: "img/portadas/musicos-sin-pasado.jpg", portadaPor: "Alex",
+      titulo: "Músicos Sin Pasado", tipo: "EP", estreno: "2026-12-23", portada: "img/portadas/musicos-sin-pasado.jpg", portadaPor: "Alex",
       links: { spotify: "", appleMusic: "" }
     }
   ],
